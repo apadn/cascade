@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "url": "https://example.com/cascade/CascadeSetup-1.0.1.exe",
+  "sha256": "9f2c1e0d4b7a83c5e6f10d2b4c8a6e9f3d5b7c1a8e0f2d4c6b8a1e3f5d7c9b0a",
+  "size": 78433456,
+  "notes": "修复分卷压缩包首个分片被误判为普通 ZIP 的问题。"
+}

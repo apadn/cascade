@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+release/
+*.user
+.vs/
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+.vscode/
+.DS_Store
+Thumbs.db
